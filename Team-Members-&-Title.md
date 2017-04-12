@@ -6,4 +6,4 @@ Nhi - Developer (UI)
 
 Harry - Project Owner
 
-Nathan - Unknown
+Nathan - Developer (?)
