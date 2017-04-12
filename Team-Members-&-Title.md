@@ -4,6 +4,6 @@ Minura - Team Lead
 
 Nhi - Developer (UI)
 
-Harry - Project Owner
+Harry - Project Owner & Unit Testing
 
 Nathan - Unknown
