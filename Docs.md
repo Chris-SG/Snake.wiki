@@ -1,1 +1,1 @@
-{empty}
+* Vision Doc - [Click to open Google Doc](https://docs.google.com/document/d/1THQGEtC5S3Glb7G9IitKoGMgwnPeN2TD1eSuZDwmaX0/edit?usp=sharing)
