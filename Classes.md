@@ -4,7 +4,7 @@ GameResources - ALL
 
 Grid - Chris
 
-Snake - Nathan
+SnakeObject - Nathan
 
 DrawGame - Nhi
 
