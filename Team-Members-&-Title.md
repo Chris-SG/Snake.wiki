@@ -4,6 +4,6 @@ Minura - Team Lead
 
 Nhi - Developer (UI)
 
-Harry - Project Owner
+Harry - Previous Project Owner (left)
 
-Nathan - Developer (?)
+Nathan - Project Owner
