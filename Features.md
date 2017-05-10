@@ -3,3 +3,4 @@
 * Can collect different fruits
   * Different fruits give different scores
 * High Scores are recorded and can be accessed in the menu
+
