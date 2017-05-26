@@ -10,4 +10,4 @@
 
 * Meeting Minutes 5 - [Click to open Google Doc](https://docs.google.com/document/d/1PwY8Kz6ZMrOp_L69YTJar_G2PvUBLFMg9QtmLEK5g34/edit?usp=sharing)
 
-* Meeting Minutes 6 - [Click to open Google Doc](To be added)
+* Meeting Minutes 6 - [Click to open Google Doc](https://docs.google.com/document/d/1cdUoQu6g61XDNaRv6pB9Nufdoacgh6Chd8Y-XECZps0/edit?usp=sharing)
