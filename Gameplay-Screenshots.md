@@ -1,11 +1,11 @@
 ## Main Menu
-![Main Menu](http://i.imgur.com/wnMtZA2.png)
+![Main Menu](http://i.imgur.com/cXQ0a0c.png)
 
 ## Options Menu
-![Options Menu](http://imgur.com/bIOlRNz)
+![Options Menu](http://i.imgur.com/gLvrOHl.png)
 
 ## In-Game
-![In-Game](http://imgur.com/hcdSF51)
+![In-Game](http://i.imgur.com/hOAwcZW.png)
 
 ## Game Over Screen
-![Game Over Screen](http://imgur.com/YXOX6qs)
+![Game Over Screen](http://i.imgur.com/ius8uQt.png)
