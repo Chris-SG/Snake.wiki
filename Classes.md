@@ -12,7 +12,7 @@ Food.cs
 Item.cs
 
 
-##Nhi
+## Nhi
 DrawGame.cs
 User Interface
 
