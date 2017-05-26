@@ -1,5 +1,5 @@
 ## Main Menu
-![Main Menu](http://imgur.com/wnMtZA2)
+![Main Menu](http://i.imgur.com/wnMtZA2.png)
 
 ## Options Menu
 ![Options Menu](http://imgur.com/bIOlRNz)
